@@ -18,7 +18,7 @@ export const Hero = () => {
         </a>
       </div>
       <img
-        src={getImageUrl("hero/hero1.jpg")}
+        src={getImageUrl("hero/hero22.jpg")}
         alt="Hero image of me"
         className={styles.heroImg}
       />
